@@ -12,6 +12,6 @@ public void launch() {
 	WebDriver driver = new ChromeDriver();
 	driver.manage().window().maximize();
 	driver.get("https://www.audi.in/en/");
-	Reporter.log("Audi is launched",true);
+	Reporter.log("Audipage is launched",true);
 }
 }
